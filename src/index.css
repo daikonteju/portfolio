@@ -1,44 +1,68 @@
 @import "tailwindcss";
 
-/* ------------------------------------------------------------
-   Theme: your colors and fonts. These become Tailwind classes,
-   e.g. --color-accent → bg-accent, text-accent, border-accent
-   and --font-hand → font-hand
-   ------------------------------------------------------------ */
 @theme {
-  --color-paper: #f6efe3;
-  --color-paper-dark: #ece1cf;
-  --color-ink: #2e2a26;
-  --color-muted: #6f655a;
-  --color-accent: #c0675a;   /* change to your favorite color */
-  --color-tape: rgb(240 221 160 / 0.75);
-  --color-sticker-pink: #f3d9d3;
-  --color-sticker-green: #e3ead9;
-  --color-sticker-yellow: #f5e9c8;
+  --color-paper: #fdf8ec;
+  --color-ink: #2b2a28;
+  --color-muted: #6b665d;
+  --color-accent: #e0453a;
+  --color-pink: #f2899c;
+  --color-pink-light: #fbd3dc;
+  --color-pink-dark: #e0607a;
+  --color-olive: #6f7d2c;
+  --color-olive-light: #dde3bb;
+  --color-sky: #cfe5f3;
+  --color-butter: #f8e7a6;
 
-  --font-sans: "Inter", sans-serif;
-  --font-serif: "DM Serif Display", serif;
-  --font-hand: "Caveat", cursive;
+  --font-sans: "Poppins", sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-hand: "Sacramento", cursive;
 
-  --shadow-paper: 0 6px 18px rgb(60 40 20 / 0.15);
+  --shadow-paper: 0 6px 18px rgb(60 40 20 / 0.12);
   --shadow-sticker: 3px 3px 0 var(--color-ink);
 }
 
-/* ------------------------------------------------------------
-   Scrapbook textures that plain Tailwind classes can't do.
-   Use them like any other class: className="paper-grain"
-   ------------------------------------------------------------ */
-@utility paper-grain {
-  background-image: radial-gradient(rgb(0 0 0 / 0.035) 1px, transparent 1px);
-  background-size: 4px 4px;
+
+  @utility paper-grain {
+  background-image:
+    linear-gradient(90deg, rgb(242 137 156 / 0.12) 50%, transparent 50%),
+    linear-gradient(rgb(242 137 156 / 0.12) 50%, transparent 50%);
+  background-size: 32px 32px;
+}
+
+@utility grid-paper {
+  background-color: #fdf1f2;
+  background-image:
+    linear-gradient(rgb(242 137 156 / 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(242 137 156 / 0.25) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@utility gingham-pink {
+  background-color: #fff;
+  background-image:
+    linear-gradient(90deg, rgb(242 137 156 / 0.55) 50%, transparent 50%),
+    linear-gradient(rgb(242 137 156 / 0.55) 50%, transparent 50%);
+  background-size: 12px 12px;
+}
+
+@utility gingham-olive {
+  background-color: #fff;
+  background-image:
+    linear-gradient(90deg, rgb(111 125 44 / 0.45) 50%, transparent 50%),
+    linear-gradient(rgb(111 125 44 / 0.45) 50%, transparent 50%);
+  background-size: 12px 12px;
+}
+
+@utility checker-strip {
+  background: repeating-conic-gradient(var(--color-olive) 0 25%, var(--color-paper) 0 50%) 0 0 / 14px 14px;
 }
 
 @utility notebook-lines {
-  background-image: repeating-linear-gradient(
-    transparent, transparent 31px, #e6dccb 32px
-  );
+  background-image: repeating-linear-gradient(transparent, transparent 31px, #f3d5da 32px);
   line-height: 32px;
 }
+
+
 
 html {
   scroll-behavior: smooth;

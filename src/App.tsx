@@ -17,8 +17,11 @@ export default function App() {
         <Skills />
         <Contact />
       </main>
-      <footer className="py-8 text-center font-hand text-xl text-muted">
-        made with love (and lots of coffee) by {profile.name.split(' ')[0]}
+      <footer>
+        <div className="checker-strip h-3.5" />
+        <p className="py-8 text-center font-hand text-3xl text-muted">
+          made with love by {profile.name.split(' ')[0]}
+        </p>
       </footer>
     </div>
   )
