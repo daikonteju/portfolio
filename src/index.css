@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------
+   Theme: your colors and fonts. These become Tailwind classes,
+   e.g. --color-accent → bg-accent, text-accent, border-accent
+   and --font-hand → font-hand
+   ------------------------------------------------------------ */
+@theme {
+  --color-paper: #f6efe3;
+  --color-paper-dark: #ece1cf;
+  --color-ink: #2e2a26;
+  --color-muted: #6f655a;
+  --color-accent: #c0675a;   /* change to your favorite color */
+  --color-tape: rgb(240 221 160 / 0.75);
+  --color-sticker-pink: #f3d9d3;
+  --color-sticker-green: #e3ead9;
+  --color-sticker-yellow: #f5e9c8;
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "DM Serif Display", serif;
+  --font-hand: "Caveat", cursive;
+
+  --shadow-paper: 0 6px 18px rgb(60 40 20 / 0.15);
+  --shadow-sticker: 3px 3px 0 var(--color-ink);
+}
+
+/* ------------------------------------------------------------
+   Scrapbook textures that plain Tailwind classes can't do.
+   Use them like any other class: className="paper-grain"
+   ------------------------------------------------------------ */
+@utility paper-grain {
+  background-image: radial-gradient(rgb(0 0 0 / 0.035) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+@utility notebook-lines {
+  background-image: repeating-linear-gradient(
+    transparent, transparent 31px, #e6dccb 32px
+  );
+  line-height: 32px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
