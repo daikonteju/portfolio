@@ -53,7 +53,7 @@ export const projects: Project[] = [
     image: 'acm.png',
     tags: ['Canva', 'Editorial Design', 'Typography', 'Layout', 'Branding'],
     links: [
-      { label: 'View yearbook', url: '' },
+      { label: 'Canva', url: 'https://canva.link/jnt82zq7ousrr5b' },
     ],
   },
 ]
